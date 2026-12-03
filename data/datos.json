@@ -1,0 +1,430 @@
+{
+  "terminos": [
+    {
+      "id": "canon",
+      "termino": "Canon",
+      "correcciones": ["cannon", "kanon", "canón"],
+      "tipo": "Oficial",
+      "destacado": true,
+      "resumen": "Conjunto de historias, eventos y reglas que las editoriales consideran oficiales dentro de la continuidad principal de un universo.",
+      "definicionLarga": "Conjunto de historias, eventos, reglas y elementos narrativos que las editoriales o propietarios de una franquicia consideran oficiales y válidos dentro de la continuidad principal. Funciona como la línea base que define qué ocurrió realmente en la vida del personaje o universo, separando la cronología central de historias alternativas, parodias o relatos no autorizados.",
+      "popularizacion": "Proviene de la teología y la teoría literaria para designar textos sagrados o auténticos de un autor, pero se consolidó en la cultura del cómic entre los años 70 y 80 ante las complejas cronologías y reinicios de editoriales como DC y Marvel.",
+      "tiendas": ["la-vineteca", "velvet-room", "libreria-torre"]
+    },
+    {
+      "id": "retcon",
+      "termino": "Retcon",
+      "correcciones": ["redcon", "retkon", "continuidad retroactiva"],
+      "tipo": "Oficial",
+      "destacado": false,
+      "resumen": "Modificar, añadir o reinterpretar hechos pasados de un personaje para justificar nuevas tramas o corregir incoherencias previas.",
+      "definicionLarga": "Recurso por el cual una editorial o guionista modifica, añade o reinterpreta hechos pasados de un personaje para justificar nuevas tramas, dar mayor profundidad a una etapa o corregir contradicciones acumuladas con el tiempo.",
+      "popularizacion": "Aunque la palabra tiene raíces teológicas y literarias, en el mundo del cómic se popularizó a principios de los años 80 gracias al guionista Roy Thomas y a los grandes eventos editoriales que reordenaron universos enteros.",
+      "tiendas": ["la-vineteca", "velvet-room"]
+    },
+    {
+      "id": "crossover",
+      "termino": "Crossover",
+      "correcciones": ["crosover", "cross over", "cruce"],
+      "tipo": "Oficial",
+      "destacado": true,
+      "resumen": "Encuentro en una misma historia entre personajes o series que normalmente pertenecen a distintas líneas o universos.",
+      "definicionLarga": "Encuentro narrativo en el que personajes, equipos o tramas pertenecientes a distintas series o incluso a diferentes editoriales interactúan dentro de una misma historia para generar eventos especiales.",
+      "popularizacion": "Se volvió habitual durante la Edad de Plata de los cómics en los años 60, cuando los cruces entre héroes empezaron a funcionar como un atractivo comercial y narrativo constante.",
+      "tiendas": ["la-vineteca", "anime-store", "yume-anime"]
+    },
+    {
+      "id": "spin-off",
+      "termino": "Spin-off",
+      "correcciones": ["spinoff", "espin off", "derivado"],
+      "tipo": "Oficial",
+      "destacado": false,
+      "resumen": "Obra derivada que nace de una serie principal para centrarse en un personaje secundario, villano o aspecto del mundo original.",
+      "definicionLarga": "Obra derivada que surge de una serie principal para explorar en profundidad a un personaje secundario, un villano, una organización o un rincón específico del universo original.",
+      "popularizacion": "Adoptado de la industria audiovisual estadounidense a mediados del siglo XX, las editoriales lo emplearon ampliamente para expandir franquicias que ya habían captado la atención del público.",
+      "tiendas": ["la-vineteca", "libreria-torre"]
+    },
+    {
+      "id": "reboot",
+      "termino": "Reboot",
+      "correcciones": ["rebot", "reinicio", "ribut"],
+      "tipo": "Oficial",
+      "destacado": false,
+      "resumen": "Relanzamiento de una franquicia o personaje desde cero, dejando atrás la continuidad anterior para atraer a nuevos lectores.",
+      "definicionLarga": "Relanzamiento de una franquicia o personaje que deja atrás la continuidad anterior para empezar desde un nuevo punto de partida, redefiniendo orígenes, relaciones o dinámicas básicas con el fin de simplificar la entrada a nuevos lectores.",
+      "popularizacion": "El término ganó fuerza en el cómic y el cine entre finales de los años 90 y la década de los 2000 cuando las grandes marcas buscaban refrescar sus catálogos.",
+      "tiendas": ["la-vineteca", "velvet-room"]
+    },
+    {
+      "id": "one-shot",
+      "termino": "One-shot",
+      "correcciones": ["oneshot", "one shot", "numero unico"],
+      "tipo": "Oficial",
+      "destacado": false,
+      "resumen": "Historieta autoconclusiva que empieza y termina en un único número o especial, sin depender de una serie regular.",
+      "definicionLarga": "Historieta autoconclusiva concebida para contarse y cerrarse en un solo número o especial, sin depender de una serie regular ni exigir continuaciones obligatorias.",
+      "popularizacion": "Es un formato tradicional en la industria del cómic y del manga para experimentar con autores, géneros o historias puntuales sin comprometer la programación habitual.",
+      "tiendas": ["la-vineteca", "libreria-torre"]
+    },
+    {
+      "id": "tie-in",
+      "termino": "Tie-in",
+      "correcciones": ["tiein", "tie in", "enlace"],
+      "tipo": "Oficial",
+      "destacado": false,
+      "resumen": "Número de una serie regular conectado a un megaevento editorial para mostrar cómo afecta la trama principal a otros personajes.",
+      "definicionLarga": "Número o arco de una serie regular que se enlaza directamente con un megaevento editorial, mostrando cómo repercuten en otros personajes o escenarios las consecuencias de la trama principal.",
+      "popularizacion": "Cobró enorme protagonismo en los años 80 con la llegada de los grandes eventos cruzados de Marvel y DC, convirtiéndose en una pieza clave de su estrategia de publicación.",
+      "tiendas": ["la-vineteca", "velvet-room"]
+    },
+    {
+      "id": "tankobon",
+      "termino": "Tankōbon",
+      "correcciones": ["tankobon", "tankoubon", "tomo manga"],
+      "tipo": "Oficial",
+      "destacado": true,
+      "resumen": "Volumen recopilatorio en formato de libro que reúne varios capítulos de un manga previamente publicados en revistas.",
+      "definicionLarga": "Edición recopilatoria en formato de libro individual que reúne varios capítulos de un manga previamente serializados en revistas periódicas, generalmente con extras o correcciones del autor.",
+      "popularizacion": "Se estableció como el formato estándar del libro de manga en Japón tras la Segunda Guerra Mundial y se dio a conocer masivamente en Occidente con la expansión del manga en los años 90.",
+      "tiendas": ["anime-store", "shoppu", "yume-anime", "la-vineteca"]
+    },
+    {
+      "id": "mangaka",
+      "termino": "Mangaka",
+      "correcciones": ["mangaca", "autor manga"],
+      "tipo": "Oficial",
+      "destacado": false,
+      "resumen": "Autor o creador de manga que suele encargarse del guion, el dibujo o ambos aspectos de la obra.",
+      "definicionLarga": "Autor o creador de manga que suele encargarse del guion, el dibujo o ambos aspectos de la obra, marcando el ritmo creativo y el estilo visual de la serie.",
+      "popularizacion": "Es una palabra habitual en japonés que pasó a formar parte del vocabulario cotidiano de editores y lectores internacionales a partir del auge del manga en los años 90.",
+      "tiendas": ["anime-store", "yume-anime", "libreria-torre"]
+    },
+    {
+      "id": "shonen",
+      "termino": "Shōnen",
+      "correcciones": ["shonen", "shounen", "shonnen"],
+      "tipo": "Oficial",
+      "destacado": false,
+      "resumen": "Demografía de manga y anime dirigida principalmente a chicos adolescentes, enfocada en la acción, la aventura y la superación.",
+      "definicionLarga": "Categoría editorial de manga y anime orientada principalmente a un público adolescente masculino, habitualmente centrada en la acción, la aventura, el compañerismo y la superación personal.",
+      "popularizacion": "Impulsada por revistas semanales japonesas como Weekly Shōnen Jump en la segunda mitad del siglo XX, se convirtió en la etiqueta más reconocida del manga fuera de Japón desde los años 90.",
+      "tiendas": ["anime-store", "shoppu", "yume-anime"]
+    },
+    {
+      "id": "seinen",
+      "termino": "Seinen",
+      "correcciones": ["seynen", "manga adulto"],
+      "tipo": "Oficial",
+      "destacado": false,
+      "resumen": "Demografía de manga orientada a hombres adultos, con tramas más maduras, psicológicas, violentas o complejas.",
+      "definicionLarga": "Línea editorial de manga dirigida a un público adulto masculino, con mayor margen para abordar temas maduros, psicológicos, políticos, violentos o de tono más pausado y complejo.",
+      "popularizacion": "Se desarrolló en Japón a finales de los años 60 con revistas especializadas y ganó visibilidad internacional conforme creció el catálogo de manga para adultos.",
+      "tiendas": ["la-vineteca", "anime-store", "libreria-torre"]
+    },
+    {
+      "id": "omnibus",
+      "termino": "Omnibus",
+      "correcciones": ["omnivus", "tomo integral"],
+      "tipo": "Oficial",
+      "destacado": false,
+      "resumen": "Edición recopilatoria de gran tamaño, generalmente en tapa dura, que reúne largas etapas o series completas de cómics.",
+      "definicionLarga": "Tomo recopilatorio de gran tamaño, por lo general en tapa dura, que agrupa extensas etapas o colecciones completas de cómics en un único volumen de colección.",
+      "popularizacion": "Marvel impulsó este formato a mediados de los años 2000 para ofrecer a coleccionistas y lectores etapas clásicas en ediciones de gran presencia física.",
+      "tiendas": ["la-vineteca", "libreria-torre"]
+    },
+    {
+      "id": "variant-cover",
+      "termino": "Variant Cover",
+      "correcciones": ["variant", "portada variante", "cover variante"],
+      "tipo": "Oficial",
+      "destacado": false,
+      "resumen": "Portada alternativa de un número de cómic, hecha por otro artista o en tirada limitada, junto a la cubierta regular.",
+      "definicionLarga": "Cubierta alternativa creada para un mismo número de cómic —ya sea por otro artista, con otro estilo o en edición limitada— que convive con la portada principal.",
+      "popularizacion": "Tuvo un boom comercial en la década de 1990 en el mercado estadounidense, muy ligado al coleccionismo y a la especulación de números especiales.",
+      "tiendas": ["la-vineteca", "velvet-room"]
+    },
+    {
+      "id": "cliffhanger",
+      "termino": "Cliffhanger",
+      "correcciones": ["clifhanger", "cliff hanger", "suspenso"],
+      "tipo": "Oficial",
+      "destacado": false,
+      "resumen": "Final en suspenso de un capítulo o número que deja un conflicto sin resolver para impulsar la lectura del siguiente.",
+      "definicionLarga": "Cierre en suspenso al final de un capítulo o número en el que los personajes quedan ante una amenaza, revelación o dilema sin resolver para impulsar la lectura de la siguiente entrega.",
+      "popularizacion": "Heredado de la narrativa por entregas y los seriales cinematográficos, ha sido un recurso habitual en revistas y cómics desde sus primeras etapas.",
+      "tiendas": ["la-vineteca", "libreria-torre"]
+    },
+    {
+      "id": "elseworlds",
+      "termino": "Elseworlds / What If...",
+      "correcciones": ["elseworlds", "what if", "universo alterno"],
+      "tipo": "Oficial",
+      "destacado": false,
+      "resumen": "Sellos o líneas oficiales para contar historias fuera del canon principal, explorando realidades o épocas alternativas.",
+      "definicionLarga": "Sellos o líneas editoriales oficiales dedicadas a contar historias al margen de la continuidad principal, probando qué pasaría si los personajes vivieran en otras épocas, realidades o circunstancias.",
+      "popularizacion": "Marvel estrenó What If? en 1977 y DC consolidó Elseworlds en 1989, dando un marco oficial a los relatos alternativos dentro de las grandes editoriales.",
+      "tiendas": ["la-vineteca", "velvet-room"]
+    },
+    {
+      "id": "uxas",
+      "termino": "Uxas",
+      "correcciones": ["uksas", "darkseid joven"],
+      "tipo": "Fans",
+      "destacado": false,
+      "resumen": "Nombre original de Darkseid antes de obtener el Efecto Omega; los fans lo usan para su etapa joven o como guiño de lore.",
+      "definicionLarga": "Nombre original del tirano Darkseid antes de alcanzar el poder del Efecto Omega; entre los fans suele emplearse para hablar de su etapa previa o para mostrar familiaridad con los detalles más profundos del personaje.",
+      "popularizacion": "Creado por Jack Kirby en los años 70, cobró mucha mayor visibilidad entre el público general tras aparecer en La Liga de la Justicia de Zack Snyder en 2021.",
+      "tiendas": ["velvet-room", "la-vineteca"]
+    },
+    {
+      "id": "headcanon",
+      "termino": "Headcanon",
+      "correcciones": ["head canon", "jedcanon", "headcannon"],
+      "tipo": "Fans",
+      "destacado": true,
+      "resumen": "Interpretación o detalle sobre un personaje o historia que un fan asume como propio sin confirmación oficial en la obra.",
+      "definicionLarga": "Idea, interpretación o detalle sobre un personaje o historia que un aficionado adopta como propio y verosímil, aun sabiendo que no cuenta con confirmación oficial dentro de la obra.",
+      "popularizacion": "Se extendió con fuerza en foros de internet, blogs y plataformas como Tumblr y LiveJournal a finales de la década de los 2000.",
+      "tiendas": ["la-vineteca", "velvet-room", "yume-anime"]
+    },
+    {
+      "id": "ship",
+      "termino": "Ship / Shippear",
+      "correcciones": ["ship", "shippear", "shipear"],
+      "tipo": "Fans",
+      "destacado": false,
+      "resumen": "Apoyar, imaginar o desear una relación romántica entre dos personajes de ficción, sea o no oficial en la trama.",
+      "definicionLarga": "Apoyar, imaginar o desear una relación romántica entre dos personajes de ficción, tanto si tiene base en la historia oficial como si nace únicamente de la afinidad que ven los fans.",
+      "popularizacion": "Surgió en los años 90 en comunidades de The X-Files a partir de la palabra relationship y se volvió habitual en los fandoms de cómics, series y manga.",
+      "tiendas": ["anime-store", "shoppu", "yume-anime"]
+    },
+    {
+      "id": "nerfear",
+      "termino": "Nerfear",
+      "correcciones": ["nerf", "nerfeado"],
+      "tipo": "Fans",
+      "destacado": false,
+      "resumen": "Reducir notablemente el poder, inteligencia o eficacia de un personaje respecto a lo mostrado antes para equilibrar la historia.",
+      "definicionLarga": "Disminuir de forma notable el poder, la astucia o la eficacia de un personaje respecto a lo que había mostrado antes, ya sea por exigencias del guion o para equilibrar un enfrentamiento.",
+      "popularizacion": "Llegó desde el vocabulario de los videojuegos —vinculado a los dardos de espuma Nerf— a las discusiones de cómics y anime durante los años 2000.",
+      "tiendas": ["velvet-room", "shoppu"]
+    },
+    {
+      "id": "power-scaling",
+      "termino": "Power Scaling",
+      "correcciones": ["powerscaling", "escala de poder", "power scale"],
+      "tipo": "Fans",
+      "destacado": true,
+      "resumen": "Práctica de comparar y jerarquizar qué personaje es más fuerte según sus hazañas, combates y habilidades en la obra.",
+      "definicionLarga": "Ejercicio habitual en comunidades de fans para comparar y jerarquizar la fuerza, velocidad o destructividad de distintos personajes a partir de sus hazañas, combates y declaraciones en la obra.",
+      "popularizacion": "Se asentó en foros de debate y comunidades de manga y superhéroes a lo largo de la década de los 2010.",
+      "tiendas": ["velvet-room", "anime-store"]
+    },
+    {
+      "id": "mary-sue",
+      "termino": "Mary Sue / Gary Stu",
+      "correcciones": ["mary sue", "gary stu", "marisue"],
+      "tipo": "Fans",
+      "destacado": false,
+      "resumen": "Calificativo para un personaje percibido como demasiado perfecto, sin defectos reales, que resuelve todo sin esfuerzo.",
+      "definicionLarga": "Calificativo usado en la crítica de fans para señalar a un personaje percibido como excesivamente idealizado, sin fallos significativos, que supera obstáculos sin esfuerzo y atrae de inmediato la admiración de casi todos.",
+      "popularizacion": "Nació en 1973 en una parodia de Star Trek publicada en un fanzine por Paula Smith y se volvió un término recurrente en los debates en línea sobre personajes.",
+      "tiendas": ["la-vineteca", "libreria-torre"]
+    },
+    {
+      "id": "plot-armor",
+      "termino": "Plot Armor",
+      "correcciones": ["plotarmor", "armadura de guion"],
+      "tipo": "Fans",
+      "destacado": true,
+      "resumen": "Sensación de que un personaje sobrevive a situaciones mortales o imposibles solo porque la historia necesita mantenerlo vivo.",
+      "definicionLarga": "Sensación de que un personaje sale ileso de situaciones mortales o imposibles no por mérito propio, sino porque la historia necesita mantenerlo vivo para continuar.",
+      "popularizacion": "Se popularizó en foros de internet y sitios dedicados a recursos narrativos como TV Tropes a mediados de los años 2000.",
+      "tiendas": ["la-vineteca", "anime-store", "velvet-room"]
+    },
+    {
+      "id": "nakama",
+      "termino": "Nakama",
+      "correcciones": ["nacama", "companero"],
+      "tipo": "Fans",
+      "destacado": false,
+      "resumen": "Palabra japonesa para compañero o amigo cercano, usada en el fandom para destacar lazos profundos de lealtad y hermandad.",
+      "definicionLarga": "Palabra japonesa que remite a un compañero o amigo cercano y que los seguidores del manga suelen usar para destacar lazos profundos de lealtad y camaradería entre personajes.",
+      "popularizacion": "Se volvió muy conocida entre los fans internacionales de manga y anime a comienzos de los años 2000 a raíz del alcance mundial de One Piece.",
+      "tiendas": ["anime-store", "shoppu", "yume-anime"]
+    },
+    {
+      "id": "waifu",
+      "termino": "Waifu / Husbando",
+      "correcciones": ["waifu", "husbando", "guaifu"],
+      "tipo": "Fans",
+      "destacado": false,
+      "resumen": "Personaje femenino (waifu) o masculino (husbando) de ficción por el que un fan siente especial cariño o predilección.",
+      "definicionLarga": "Expresión coloquial para referirse a un personaje femenino (waifu) o masculino (husbando) de ficción por el que un aficionado siente especial predilección, cariño o atracción.",
+      "popularizacion": "Ganó tracción a partir de una escena de Azumanga Daioh (2002) y se difundió ampliamente en foros de internet y comunidades de anime a mediados de los años 2000.",
+      "tiendas": ["anime-store", "shoppu", "yume-anime"]
+    },
+    {
+      "id": "ooc",
+      "termino": "OOC (Out of Character)",
+      "correcciones": ["ooc", "out of character", "fuera de personaje"],
+      "tipo": "Fans",
+      "destacado": false,
+      "resumen": "Situación en la que un personaje actúa o habla de forma contraria a su personalidad habitual en un fanfic o mal guion.",
+      "definicionLarga": "Sigla usada cuando un personaje se comporta, habla o toma decisiones que chocan con su carácter habitual, algo que se señala tanto en fanfics como en guiones oficiales mal enfocados.",
+      "popularizacion": "Procede de los juegos de rol y pasó a las comunidades de escritura fan y discusión de cómics en los años 90.",
+      "tiendas": ["la-vineteca", "velvet-room"]
+    },
+    {
+      "id": "prep-time",
+      "termino": "Prep Time",
+      "correcciones": ["preptime", "tiempo de preparacion"],
+      "tipo": "Fans",
+      "destacado": false,
+      "resumen": "Argumento de debate según el cual un personaje sin poderes puede ganar si tiene tiempo previo para planear y equiparse.",
+      "definicionLarga": "Recurso argumental de los debates entre fans según el cual un personaje sin superpoderes puede imponerse a oponentes muy superiores si dispone de tiempo previo para estudiar, planear y equiparse.",
+      "popularizacion": "Se hizo famoso en foros de cómics desde finales de los años 90, especialmente en discusiones sobre Batman frente a rivales con poderes cósmicos o sobrehumanos.",
+      "tiendas": ["velvet-room", "la-vineteca"]
+    },
+    {
+      "id": "seiyuu",
+      "termino": "Seiyuu",
+      "correcciones": ["seiyu", "seiyū", "actor de voz"],
+      "tipo": "Fans",
+      "destacado": false,
+      "resumen": "Término que los fans internacionales usan para referirse a los actores de voz japoneses de anime y videojuegos.",
+      "definicionLarga": "Término que los seguidores internacionales emplean para designar a los actores de doblaje japoneses que interpretan las voces de personajes de anime y videojuegos.",
+      "popularizacion": "Aunque en Japón es la palabra corriente para estos intérpretes, los fans de fuera empezaron a usarla con frecuencia en los años 2000 al seguir de cerca el reparto y los eventos de doblaje.",
+      "tiendas": ["anime-store", "yume-anime", "shoppu"]
+    },
+    {
+      "id": "mangabro",
+      "termino": "Mangabro",
+      "correcciones": ["manga bro", "elitista manga"],
+      "tipo": "Fans",
+      "destacado": false,
+      "resumen": "Apodo irónico para un lector de manga que adopta una actitud presumida o elitista frente al anime o al cómic occidental.",
+      "definicionLarga": "Apodo informal y a menudo irónico dirigido a un lector de manga que adopta una postura presumida o elitista frente a quienes prefieren el anime o los cómics occidentales.",
+      "popularizacion": "Empezó a circular en redes sociales como Twitter (X) y TikTok hacia finales de la década de los 2010.",
+      "tiendas": ["anime-store", "yume-anime"]
+    },
+    {
+      "id": "fanon",
+      "termino": "Fanon",
+      "correcciones": ["fannon", "canon fan"],
+      "tipo": "Fans",
+      "destacado": false,
+      "resumen": "Ideas, apodos o dinámicas creadas por los fans que se repiten tanto que parecen oficiales para parte de la comunidad.",
+      "definicionLarga": "Conjunto de suposiciones, apodos, dinámicas o detalles creados por la comunidad que se repiten tanto que acaban pareciendo oficiales para muchos seguidores, pese a no figurar en la obra original.",
+      "popularizacion": "Surgió en entornos de ciencia ficción y fanfiction a finales de los años 90 como contrapunto del canon oficial.",
+      "tiendas": ["velvet-room", "la-vineteca", "yume-anime"]
+    },
+    {
+      "id": "glass-cannon",
+      "termino": "Glass Cannon",
+      "correcciones": ["glasscannon", "canon de cristal", "cañon de cristal"],
+      "tipo": "Fans",
+      "destacado": false,
+      "resumen": "Personaje con un ataque muy destructivo pero poca resistencia física, capaz de arrasar si pega primero o caer rápido si lo golpean.",
+      "definicionLarga": "Arquetipo de personaje que cuenta con un poder ofensivo enorme pero con muy poca resistencia física, de modo que puede arrasar a un rival si golpea primero, pero cae rápido si es alcanzado.",
+      "popularizacion": "Tomado de los juegos de rol y estrategia, se incorporó en los años 2010 a las conversaciones de fans sobre combates y habilidades en cómics y manga.",
+      "tiendas": ["velvet-room", "shoppu"]
+    }
+  ],
+  "tiendas": [
+    {
+      "id": "la-vineteca",
+      "nombre": "La Viñeteca",
+      "zona": "Sopocachi, La Paz",
+      "direccion": "Shopping V Centenario, Local 5 — Avenida 6 de Agosto casi calle J. J. Pérez (zona Sopocachi / Centro), La Paz, Bolivia.",
+      "horarios": "Lunes a viernes de 09:00 a 20:00 hrs; sábados de 10:00 a 18:30 hrs.",
+      "resumen": "Primera librería especializada en historietas, novelas gráficas y narrativa visual de Bolivia.",
+      "descripcion": "Es la primera librería especializada en historietas, novelas gráficas y narrativa visual de Bolivia. Funciona como un espacio cultural y punto de encuentro clave para lectores, coleccionistas y autores, ofreciendo un catálogo que abarca desde cómics clásicos estadounidenses (Marvel, DC), manga japonés y cómic europeo, hasta una destacada sección dedicada a la historieta nacional y fanzines independientes de autores bolivianos.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=La+Vineteca+La+Paz+Bolivia",
+      "imagenes": [
+        "Images/Vin1.jpg",
+        "Images/Vin2.jpg",
+        "Images/Vin3.jpg"
+      ],
+      "terminos": ["canon", "tankobon", "crossover", "omnibus"]
+    },
+    {
+      "id": "anime-store",
+      "nombre": "Anime Store Bolivia",
+      "zona": "Calle Sagárnaga, La Paz",
+      "direccion": "Calle Sagárnaga, La Paz, Bolivia.",
+      "horarios": "Lunes de 10:00 a 00:00 hrs; martes de 00:00 a 07:30 y de 10:00 a 19:30 hrs; miércoles a viernes de 10:00 a 19:30 hrs; sábados de 10:00 a 19:00 hrs; domingos cerrado.",
+      "resumen": "Tienda especializada en productos de anime y cultura pop japonesa en La Paz, orientada a fans y coleccionistas.",
+      "descripcion": "Es una tienda especializada en productos de anime y cultura pop japonesa en La Paz (con presencia también en otras ciudades como Santa Cruz de la Sierra), orientada a fans y coleccionistas de mercancía temática y entretenimiento geek. (Nota: No figura un dato oficial confirmado sobre su año exacto de apertura ni su catálogo detallado en fuentes públicas).",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anime+Store+Bolivia+Calle+Sagarnaga+La+Paz",
+      "imagenes": [
+        "Images/An1.jpg",
+        "Images/An2.jpg"
+      ],
+      "terminos": ["tankobon", "shonen", "mangaka", "nakama"]
+    },
+    {
+      "id": "velvet-room",
+      "nombre": "Velvet Room Bolivia",
+      "zona": "Av. Mariscal Santa Cruz / Casco Urbano Central, La Paz",
+      "direccion": "Zona central de La Paz, Bolivia (registrada en el sector de la Av. Mariscal Santa Cruz / Casco Urbano Central, sin numeración exacta confirmada en el registro).",
+      "horarios": "Lunes a jueves de 15:00 a 20:00 hrs; viernes de 11:00 a 13:00 y de 17:00 a 20:00 hrs; sábados de 10:00 a 13:30 hrs; domingos cerrado.",
+      "resumen": "Tienda de cómics y cultura geek en La Paz, orientada a lectores y seguidores de historietas y mercancía temática.",
+      "descripcion": "Es una tienda de cómics y cultura geek ubicada en La Paz, orientada a lectores y seguidores de historietas y mercancía temática en la ciudad. (Nota: No figura un dato oficial confirmado sobre su año de apertura ni el detalle completo de su catálogo en fuentes públicas).",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Velvet+Room+Bolivia+La+Paz",
+      "imagenes": [
+        "Images/Vel1.jpg",
+        "Images/Vel2.jpg"
+      ],
+      "terminos": ["canon", "variant-cover", "power-scaling", "headcanon"]
+    },
+    {
+      "id": "shoppu",
+      "nombre": "Shoppu Tienda Anime La Paz",
+      "zona": "Av. Mariscal Santa Cruz / Casco Urbano Central, La Paz",
+      "direccion": "Zona central de La Paz, Bolivia (registrada en el sector de la Av. Mariscal Santa Cruz / Casco Urbano Central, con referencia cercana al n.º 1351).",
+      "horarios": "Lunes a viernes de 10:00 a 20:00 hrs; sábados de 10:00 a 17:00 hrs; domingos cerrado.",
+      "resumen": "Tienda dedicada al anime, el manga, las figuras y la cultura pop asiática en el centro de La Paz.",
+      "descripcion": "Es una tienda dedicada al anime, el manga, las figuras y la cultura pop asiática en La Paz, orientada a fans y coleccionistas que buscan artículos temáticos y entretenimiento geek. (Nota: No figura un dato oficial confirmado sobre su año exacto de apertura en fuentes públicas).",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shoppu+Tienda+Anime+La+Paz",
+      "imagenes": [
+        "Images/Shop1.jpg",
+        "Images/Shop2.jpg"
+      ],
+      "terminos": ["shonen", "waifu", "seiyuu", "tankobon"]
+    },
+    {
+      "id": "yume-anime",
+      "nombre": "Yume Anime Store",
+      "zona": "Zona Central (Av. Mariscal Santa Cruz), La Paz",
+      "direccion": "Av. Mariscal Santa Cruz n.º 2150, Edificio Esperanza, Local 6 (frente a TIGO / sector COTEL), zona central de La Paz, Bolivia.",
+      "horarios": "Lunes a sábado de 12:30 a 20:00 hrs; domingos cerrado.",
+      "resumen": "Tienda dedicada al anime y la cultura pop japonesa en La Paz, orientada a fans y coleccionistas.",
+      "descripcion": "Es una tienda dedicada al anime y la cultura pop japonesa en La Paz, orientada a fans y coleccionistas de artículos y mercancía temática. (Nota: No figura un dato oficial confirmado sobre su año exacto de apertura ni el detalle completo de su catálogo en fuentes públicas).",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yume+Anime+Store+La+Paz",
+      "imagenes": [
+        "Images/Yum1.jpg",
+        "Images/Yum2.jpg"
+      ],
+      "terminos": ["tankobon", "mangaka", "headcanon", "ship"]
+    },
+    {
+      "id": "libreria-torre",
+      "nombre": "Librería Editorial Torre",
+      "zona": "Zona Central (Plaza Murillo), La Paz",
+      "direccion": "Zona Central, sector Plaza Murillo, Calle Bolívar n.º 616, La Paz, Bolivia.",
+      "horarios": "Lunes a viernes de 10:00 a 19:00 hrs; sábados de 10:00 a 14:00 hrs; domingos cerrado.",
+      "resumen": "Librería y editorial en La Paz dedicada a publicaciones literarias, culturales y gráficas vinculadas a la narrativa.",
+      "descripcion": "Es una librería y editorial en La Paz dedicada a la comercialización y difusión de publicaciones literarias, culturales y gráficas, con participación en ferias del libro y actividades vinculadas a la lectura y la narrativa en la ciudad. (Nota: No figura un dato oficial confirmado sobre su año exacto de fundación ni el detalle completo de su catálogo en fuentes públicas).",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Libreria+Editorial+Torre+La+Paz",
+      "imagenes": [
+        "Images/Torre1.jpg",
+        "Images/Torre2.jpg",
+        "Images/Torre3.jpg"
+      ],
+      "terminos": ["canon", "spin-off", "one-shot", "omnibus"]
+    }
+  ]
+}
+
+
